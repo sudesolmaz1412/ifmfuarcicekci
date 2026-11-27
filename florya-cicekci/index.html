@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Florya Çiçekçi | Florya Çiçek Siparişi</title>
+
+<meta name="description"
+content="Florya çiçekçi ve çiçek siparişi. Buket, orkide, saksı bitkisi, çelenk ve özel gün çiçek gönderimi için iletişime geçin.">
+
+<meta name="robots"
+content="index,follow,max-image-preview:large,max-snippet:-1">
+
+<link rel="canonical"
+href="https://ifmfuarcicek.com/florya-cicekci/">
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:#f7f3eb;color:#171914;line-height:1.7}
+a{text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1120px,92%);margin:auto}
+.top{background:#101510;color:#fff;padding:10px 0}
+.topin{display:flex;align-items:center;justify-content:space-between;gap:15px;font-size:13px}
+.top a{color:#fff;font-weight:900}
+header{background:#fff;border-bottom:1px solid #e3ddd1}
+.head{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:Georgia,serif;font-size:25px;font-weight:900;color:#111}
+.brand span{color:#ae7b27}
+.phone{padding:12px 18px;background:#101510;color:#fff;border-radius:999px;font-weight:900}
+.hero{background:#fff}
+.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;min-height:620px}
+.heroCopy{padding:70px max(5vw,42px);display:flex;flex-direction:column;justify-content:center}
+.heroImage{overflow:hidden}
+.heroImage img{width:100%;height:100%;object-fit:cover}
+.label{font-size:11px;letter-spacing:2px;font-weight:950;color:#ae7b27;text-transform:uppercase}
+h1{font-family:Georgia,serif;font-size:clamp(44px,6vw,72px);line-height:.98;letter-spacing:-3px;margin:15px 0 24px}
+h2{font-family:Georgia,serif;font-size:clamp(32px,5vw,48px);line-height:1.08;letter-spacing:-2px;margin:0 0 20px}
+h3{font-family:Georgia,serif;font-size:23px;margin:0 0 8px}
+.lead{font-size:19px;color:#62645f}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 23px;border-radius:999px;font-weight:950}
+.call{background:#101510;color:#fff}
+.wa{background:#25D366;color:#fff}
+.info{background:#101510;color:#fff}
+.infoGrid{display:grid;grid-template-columns:repeat(4,1fr)}
+.infoItem{padding:23px;border-right:1px solid #343934}
+.infoItem:last-child{border-right:0}
+.infoItem small{display:block;font-size:10px;color:#c9a256;font-weight:950;letter-spacing:1.3px}
+.infoItem strong{display:block;margin-top:5px}
+.section{padding:82px 0}
+.white{background:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.card{padding:28px;border:1px solid #dfd7ca;border-radius:22px;background:#fff}
+.white .card{background:#f7f3eb}
+.card p{margin:0;color:#62645f}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.split img{width:100%;height:440px;object-fit:cover;border-radius:28px}
+.list{list-style:none;padding:0;margin:25px 0}
+.list li{padding:13px 0;border-bottom:1px solid #ddd5c8;font-weight:800}
+.list li:before{content:"✓";color:#ae7b27;margin-right:10px}
+.cta{padding:44px;border-radius:28px;background:#101510;color:#fff}
+.cta h2{color:#fff}
+.cta p{color:#c8ccc6}
+.links{margin-top:48px}
+.links a{display:flex;justify-content:space-between;padding:17px 0;border-bottom:1px solid #ddd5c8;color:#171914;font-weight:900}
+details{padding:18px 0;border-bottom:1px solid #ddd5c8}
+summary{font-weight:900;cursor:pointer}
+details p{color:#62645f}
+.notice{margin-top:32px;padding:19px;background:#eee6d8;border-radius:18px;color:#62645f;font-size:14px}
+footer{background:#0d110d;color:#aaa;padding:35px 0;font-size:12px}
+.fixedCall{position:fixed;right:20px;bottom:92px;background:#101510;color:#fff;padding:14px 19px;border-radius:999px;font-weight:950;z-index:1000}
+.fixedWa{position:fixed;right:20px;bottom:20px;background:#25D366;color:#fff;padding:15px 20px;border-radius:999px;font-weight:950;z-index:1000}
+.popupOverlay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(6,10,7,.72);backdrop-filter:blur(6px);z-index:999999}
+.popup{position:relative;width:min(780px,96%);display:grid;grid-template-columns:.9fr 1.1fr;background:#fff;border-radius:28px;overflow:hidden}
+.popup img{width:100%;height:100%;min-height:400px;object-fit:cover}
+.popupContent{padding:40px 35px;display:flex;flex-direction:column;justify-content:center}
+.popupContent h2{font-size:35px;margin:10px 0 14px}
+.popupContent p{color:#62645f}
+.popupActions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.popupBtn{padding:14px;border-radius:999px;text-align:center;font-weight:950}
+.popupClose{position:absolute;right:14px;top:14px;width:42px;height:42px;border:0;border-radius:50%;background:#fff;font-size:25px;cursor:pointer;z-index:4}
+@media(max-width:850px){
+.heroGrid,.infoGrid,.grid,.split{grid-template-columns:1fr}
+.heroCopy{padding:55px 5vw}
+.heroImage{height:340px}
+.split img{height:310px}
+.actions .btn{width:100%}
+.fixedCall{display:none}
+.popup{grid-template-columns:1fr;max-height:90vh;overflow:auto}
+.popup img{height:190px;min-height:0}
+.popupContent{padding:26px 22px}
+.popupContent h2{font-size:30px}
+.popupActions{grid-template-columns:1fr}
+}
+</style>
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Service", "name": "Florya Çiçekçi Çiçek Siparişi", "url": "https://ifmfuarcicek.com/florya-cicekci/", "telephone": "+905386858876", "serviceType": "Florya bölgesine çiçek siparişi ve teslimat hizmeti", "areaServed": {"@type": "Place", "name": "Florya, İstanbul"}}
+</script>
+
+</head>
+
+
+<body>
+
+<div class="top">
+<div class="wrap topin">
+
+<span>
+FLORYA • ÇİÇEK SİPARİŞİ
+</span>
+
+<a href="tel:+905386858876">
+0538 685 88 76
+</a>
+
+</div>
+</div>
+
+
+<header>
+
+<div class="wrap head">
+
+<a href="/" class="brand">
+İFM <span>Çiçek</span>
+</a>
+
+<a href="tel:+905386858876" class="phone">
+📞 Hemen Ara
+</a>
+
+</div>
+
+</header>
+
+
+<section class="hero">
+
+<div class="heroGrid">
+
+<div class="heroCopy">
+
+<div class="label">
+Florya • İSTANBUL
+</div>
+
+<h1>
+Florya Çiçekçi
+</h1>
+
+<p class="lead">
+Florya bölgesine doğum günü, tebrik, geçmiş olsun, açılış veya kurumsal çiçek göndermek için güncel ürünleri öğrenin.
+</p>
+
+<p>
+Buket, orkide, saksı çiçeği, açılış çelengi ve
+kurumsal çiçek seçenekleri için telefon veya WhatsApp
+üzerinden güncel ürün ve teslimat uygunluğunu öğrenin.
+</p>
+
+<div class="actions">
+
+<a href="tel:+905386858876" class="btn call">
+📞 0538 685 88 76
+</a>
+
+<a href="https://wa.me/905386858876?text=Merhaba%20Florya%20i%C3%A7in%20%C3%A7i%C3%A7ek%20sipari%C5%9Fi%20vermek%20istiyorum" class="btn wa">
+WhatsApp'tan Sipariş
+</a>
+
+</div>
+
+</div>
+
+
+<div class="heroImage">
+
+<img
+src="/images/fuar-standi-cicek.jpg"
+alt="Florya Çiçekçi">
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="info">
+
+<div class="wrap infoGrid">
+
+<div class="infoItem">
+<small>BÖLGE</small>
+<strong>Florya</strong>
+</div>
+
+<div class="infoItem">
+<small>HİZMET</small>
+<strong>Çiçek Siparişi</strong>
+</div>
+
+<div class="infoItem">
+<small>SİPARİŞ</small>
+<strong>Telefon / WhatsApp</strong>
+</div>
+
+<div class="infoItem">
+<small>TELEFON</small>
+<strong>0538 685 88 76</strong>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section white">
+
+<div class="wrap">
+
+<div class="label">
+Florya ÇİÇEKÇİ
+</div>
+
+<h2>
+Florya bölgesine çiçek gönderin
+</h2>
+
+<p class="lead">
+Florya ve Şenlikköy hattı konut, restoran, otel ve kurumsal adreslerin yoğun olduğu bölgelerden biridir.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Çiçek Buketi</h3>
+<p>
+Doğum günü, teşekkür, kutlama ve özel günler için
+buket seçeneklerini sorun.
+</p>
+</div>
+
+<div class="card">
+<h3>Orkide & Saksı Çiçeği</h3>
+<p>
+Ev, ofis veya kurumsal ziyaretler için daha uzun
+ömürlü seçenekleri değerlendirin.
+</p>
+</div>
+
+<div class="card">
+<h3>Kurumsal Çiçek</h3>
+<p>
+Firma açılışı, iş ortağı, müşteri veya etkinlik
+tebriği için kurumsal gönderim oluşturun.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<div class="wrap split">
+
+<div>
+
+<div class="label">
+ÇİÇEK TESLİMATI
+</div>
+
+<h2>
+Sipariş verirken hangi bilgiler gerekir?
+</h2>
+
+<p class="lead">
+Doğru alıcıya ulaşabilmek için teslimat bilgilerini
+mümkün olduğunca eksiksiz paylaşın.
+</p>
+
+<ul class="list">
+
+<li>Alıcının adı ve soyadı</li>
+<li>Açık teslimat adresi</li>
+<li>Telefon bilgisi varsa</li>
+<li>Firma / ofis adı varsa</li>
+<li>Kart mesajı</li>
+<li>İstenen çiçek türü</li>
+
+</ul>
+
+</div>
+
+<img
+src="/images/fuar-standi-cicek.jpg"
+alt="Florya çiçek siparişi">
+
+</div>
+
+</section>
+
+
+<section class="section white">
+
+<div class="wrap">
+
+<div class="cta">
+
+<div class="label">
+FLORYA
+</div>
+
+<h2>
+Çiçek siparişi için hemen iletişime geçin
+</h2>
+
+<p>
+Ürün ve teslimat uygunluğu gün ve adrese göre değişebilir.
+Sipariş vermeden önce telefon veya WhatsApp üzerinden
+güncel durumu teyit edin.
+</p>
+
+<div class="actions">
+
+<a href="tel:+905386858876" class="btn call">
+📞 Hemen Ara
+</a>
+
+<a href="https://wa.me/905386858876?text=Merhaba%20Florya%20i%C3%A7in%20%C3%A7i%C3%A7ek%20sipari%C5%9Fi%20vermek%20istiyorum" class="btn wa">
+WhatsApp
+</a>
+
+</div>
+
+</div>
+
+
+<div class="links">
+
+<div class="label">
+YAKIN BÖLGE ÇİÇEKÇİ SAYFALARI
+</div>
+
+<a href="/istanbul-fuar-merkezi-cicekci/">
+<span>İFM Ana Çiçekçi Sayfası</span>
+<span>→</span>
+</a>
+
+<a href="/yesilkoy-cicekci/"><span>Yeşilköy Çiçekçi</span><span>→</span></a>
+<a href="/senlikkoy-cicekci/"><span>Şenlikköy Çiçekçi</span><span>→</span></a>
+<a href="/atakoy-cicekci/"><span>Ataköy Çiçekçi</span><span>→</span></a>
+<a href="/yenibosna-cicekci/"><span>Yenibosna Çiçekçi</span><span>→</span></a>
+
+</div>
+
+
+<div style="margin-top:55px">
+
+<div class="label">
+SIK SORULANLAR
+</div>
+
+<h2>
+Florya çiçek siparişi
+</h2>
+
+<details>
+<summary>Florya bölgesine çiçek gönderebilir miyim?</summary>
+<p>
+Teslimat adresini paylaşarak güncel bölge ve ürün
+uygunluğunu telefon veya WhatsApp üzerinden teyit edebilirsiniz.
+</p>
+</details>
+
+<details>
+<summary>Hangi çiçekleri sipariş edebilirim?</summary>
+<p>
+Mevcut ürün durumuna göre buket, orkide, saksı çiçeği,
+kurumsal aranjman veya açılış çelengi seçenekleri bulunabilir.
+</p>
+</details>
+
+<details>
+<summary>Kurumsal çiçek gönderebilir miyim?</summary>
+<p>
+Firma adı ve kart mesajı paylaşarak müşteri, iş ortağı,
+ofis veya organizasyon için kurumsal sipariş oluşturabilirsiniz.
+</p>
+</details>
+
+</div>
+
+
+<div class="notice">
+
+Bu sayfa Florya bölgesine yönelik
+çiçek siparişi ve teslimat hizmetini tanıtır.
+Belirtilen bölgede fiziksel mağaza bulunduğu iddia edilmemektedir.
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<div class="wrap">
+Florya çiçek siparişi • 0538 685 88 76
+</div>
+
+</footer>
+
+
+<a href="tel:+905386858876" class="fixedCall">
+📞 Hemen Ara
+</a>
+
+<a href="https://wa.me/905386858876?text=Merhaba%20Florya%20i%C3%A7in%20%C3%A7i%C3%A7ek%20sipari%C5%9Fi%20vermek%20istiyorum" class="fixedWa">
+WhatsApp
+</a>
+
+
+<!-- 2 SANİYE LEAD POPUP -->
+
+<div id="popup_florya_cicekci" class="popupOverlay">
+
+<div class="popup">
+
+<button
+id="close_florya_cicekci"
+class="popupClose"
+type="button">
+×
+</button>
+
+<img src="/images/fuar-standi-cicek.jpg" alt="Florya Çiçekçi">
+
+<div class="popupContent">
+
+<div class="label">
+Florya
+</div>
+
+<h2>
+Çiçek siparişi mi vereceksiniz?
+</h2>
+
+<p>
+Alıcı adresini ve istediğiniz çiçek türünü paylaşın.
+Güncel ürün ve teslimat uygunluğunu hemen öğrenin.
+</p>
+
+<div class="popupActions">
+
+<a
+href="tel:+905386858876"
+class="popupBtn call">
+📞 Tıkla Ara
+</a>
+
+<a
+href="https://wa.me/905386858876?text=Merhaba%20Florya%20i%C3%A7in%20%C3%A7i%C3%A7ek%20sipari%C5%9Fi%20vermek%20istiyorum"
+class="popupBtn wa">
+WhatsApp
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+(function(){
+
+const popup=document.getElementById("popup_florya_cicekci");
+const close=document.getElementById("close_florya_cicekci");
+
+if(!popup || !close) return;
+
+const KEY="florya_cicekci_local_popup";
+
+function closePopup(){
+popup.style.display="none";
+sessionStorage.setItem(KEY,"1");
+}
+
+if(!sessionStorage.getItem(KEY)){
+setTimeout(function(){
+popup.style.display="flex";
+},2000);
+}
+
+close.addEventListener("click",closePopup);
+
+popup.addEventListener("click",function(e){
+if(e.target===popup) closePopup();
+});
+
+document.addEventListener("keydown",function(e){
+if(e.key==="Escape") closePopup();
+});
+
+})();
+</script>
+
+</body>
+</html>
